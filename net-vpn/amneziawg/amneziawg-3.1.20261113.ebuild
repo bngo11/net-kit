@@ -6,7 +6,7 @@ inherit linux-mod-r1
 
 DESCRIPTION="AmneziaWG Linux kernel module"
 HOMEPAGE="https://github.com/amnezia-vpn/amneziawg-linux-kernel-module"
-SRC_URI="https://github.com/amnezia-vpn/amneziawg-linux-kernel-module/tarball/4569c4c67f3a57414969260cafbbd04694fbaae0 -> amneziawg-linux-kernel-module-3.1.20260906-4569c4c.tar.gz"
+SRC_URI="https://github.com/amnezia-vpn/amneziawg-linux-kernel-module/tarball/6879e270797840b148cd71e7fe04d19f9ddbda96 -> amneziawg-linux-kernel-module-3.1.20261113-6879e27.tar.gz"
 
 LICENSE="GPL-2"
 SLOT="0"
