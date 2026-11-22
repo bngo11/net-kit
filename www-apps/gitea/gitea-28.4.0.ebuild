@@ -7,8 +7,8 @@ inherit fcaps go-module tmpfiles systemd flag-o-matic user
 DESCRIPTION="A painless self-hosted Git service"
 HOMEPAGE="https://gitea.com https://github.com/go-gitea/gitea"
 
-SRC_URI="https://github.com/go-gitea/gitea/releases/download/v28.3.0/gitea-src-28.3.0.tar.gz -> gitea-src-28.3.0.tar.gz
-https://direct.funtoo.org/42/36/4c/42364c2ae900d652f2630d5a3bc4a0c304fa9a6f19cde5c5ec6b7144a63fc92aaa60c9c19321c0a0feef9f96128cc83a097cc5225adaba02e6ea464785b59f5d -> gitea-28.3.0-funtoo-go-bundle-e480be7c8b5bbb054aa1f401d4759f840cc4079d483f9afd4fc75e7a7f0208415e2f19a4690b2f94a8ce9754e70aeeee90e451532601242affd69d6f5479520a.tar.gz"
+SRC_URI="https://github.com/go-gitea/gitea/releases/download/v28.4.0/gitea-src-28.4.0.tar.gz -> gitea-src-28.4.0.tar.gz
+https://direct.funtoo.org/95/28/f6/9528f63c1bda7c3a985f54dbff8503637c218003180adcf53c824a931868c124e3da1424504038bb048cf2142a78638eaa6449ac0b6ec3dbd272eed2c1aa800a -> gitea-28.4.0-funtoo-go-bundle-42a0b1073c66fc96f89c9240aa6807c8e3e1e092df5543f80f90ee6a4fe494ac4be1432cb57990211aa7aaf0d8318373d8745de03afc80d9cbb667d9f2d495df.tar.gz"
 KEYWORDS="*"
 IUSE="systemd"
 
