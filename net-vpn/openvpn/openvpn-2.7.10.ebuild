@@ -6,10 +6,10 @@ inherit autotools flag-o-matic user linux-info tmpfiles
 
 DESCRIPTION="Robust and highly flexible tunneling application compatible with many OSes"
 
-SRC_URI="https://github.com/OpenVPN/openvpn/tarball/67dbeb2b3dfc359f2bcb05ca06d82f840cb201ef -> openvpn-2.7.9-67dbeb2.tar.gz"
+SRC_URI="https://github.com/OpenVPN/openvpn/tarball/f34325438c7ecc4abcbd280b90267f52a2c6cd85 -> openvpn-2.7.10-f343254.tar.gz"
 HOMEPAGE="https://openvpn.net/"
 
-S="${WORKDIR}/OpenVPN-openvpn-67dbeb2"
+S="${WORKDIR}/OpenVPN-openvpn-f343254"
 
 LICENSE="GPL-2"
 SLOT="0"
