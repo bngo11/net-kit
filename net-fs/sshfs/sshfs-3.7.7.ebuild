@@ -6,7 +6,7 @@ inherit meson
 
 DESCRIPTION="Fuse-filesystem utilizing the sftp service"
 HOMEPAGE="https://github.com/libfuse/sshfs"
-SRC_URI="https://github.com/libfuse/sshfs/releases/download/sshfs-3.2.0/sshfs-3.2.0.tar.gz -> sshfs-3.2.0.tar.gz"
+SRC_URI="https://github.com/libfuse/sshfs/releases/download/sshfs-3.7.7/sshfs-3.7.6-3.7.7-source-relink-v3.tar.gz -> sshfs-3.7.6-3.7.7-source-relink-v3.tar.gz"
 
 LICENSE="GPL-2"
 KEYWORDS="*"
