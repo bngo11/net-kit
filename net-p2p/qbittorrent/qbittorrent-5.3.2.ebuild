@@ -8,7 +8,7 @@ DESCRIPTION="BitTorrent client in C++ and Qt"
 HOMEPAGE="https://www.qbittorrent.org
 	  https://github.com/qbittorrent"
 
-SRC_URI="https://github.com/qbittorrent/qBittorrent/tarball/f3cfbccd42dc07e7aa174b525f6d6dfd2d0595a0 -> qBittorrent-5.3.1-f3cfbcc.tar.gz"
+SRC_URI="https://github.com/qbittorrent/qBittorrent/tarball/63f379494f2a95a49a977b235e5f48f06e883877 -> qBittorrent-5.3.2-63f3794.tar.gz"
 KEYWORDS="*"
 
 LICENSE="GPL-2"

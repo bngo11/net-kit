@@ -8,7 +8,7 @@ MY_PN="${PN/-bin/}"
 
 DESCRIPTION="Video conferencing and web conferencing service"
 HOMEPAGE="https://zoom.us"
-SRC_URI="https://cdn.zoom.us/prod/7.2.5.6661/zoom_x86_64.pkg.tar.xz -> zoom-7.2.5.6661_x86_64.pkg.tar.xz"
+SRC_URI="https://cdn.zoom.us/prod/7.3.0.7663/zoom_x86_64.pkg.tar.xz -> zoom-7.3.0.7663_x86_64.pkg.tar.xz"
 
 LICENSE="ZOOM"
 SLOT="0"
