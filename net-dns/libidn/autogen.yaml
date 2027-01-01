@@ -1,0 +1,5 @@
+libidn_rule:
+  generator: gnu-1
+  packages:
+    - libidn:
+        compression: gz

@@ -1,0 +1,14 @@
+BDEPEND=emacs? ( >=app-editors/emacs-23.1:* ) nls? ( >=sys-devel/gettext-0.17 ) >=app-portage/elt-patches-20170815
+DEFINED_PHASES=compile configure install postinst postrm prepare
+DEPEND=nls? ( >=virtual/libintl-0-r1 )
+DESCRIPTION=Internationalized Domain Names (IDN) implementation
+EAPI=8
+HOMEPAGE=https://www.gnu.org/software/libidn/
+IUSE=emacs nls
+KEYWORDS=*
+LICENSE=GPL-2 GPL-3 LGPL-3
+RDEPEND=nls? ( >=virtual/libintl-0-r1 )
+SLOT=0/12
+SRC_URI=https://ftp.gnu.org/gnu/libidn/libidn-1.44.tar.gz -> libidn-1.44.tar.gz
+_eclasses_=elisp-common	23f47b2e1de7abf387105eddd1318738	libtool	5d35e1ee93a7edfd2052fe07b8771b95	multilib	d410501a125f99ffb560b0c523cd3d1e	toolchain-funcs	e0d829078731b201984b8e02bfddd4e8
+_md5_=890a1045925de7b81117f84f667b50af

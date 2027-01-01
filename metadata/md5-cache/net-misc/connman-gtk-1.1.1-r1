@@ -10,5 +10,5 @@ LICENSE=GPL-2+
 RDEPEND=>=dev-libs/glib-2.0:2 >=x11-libs/gtk+-3.10:3 openconnect? ( >=net-vpn/openconnect-5.99 ) net-misc/connman
 SLOT=0
 SRC_URI=https://github.com/jgke/connman-gtk/archive/v1.1.1.tar.gz -> connman-gtk-1.1.1.tar.gz
-_eclasses_=autotools	619846d0d85ed5d3334692c0215a603e	gnome2-utils	8c4f10560be6126440766f4a6ed30b72	libtool	f143db5a74ccd9ca28c1234deffede96	multilib	d410501a125f99ffb560b0c523cd3d1e	toolchain-funcs	e0d829078731b201984b8e02bfddd4e8	xdg-utils	91bb690f22373080fa695be019b7ef94
+_eclasses_=autotools	619846d0d85ed5d3334692c0215a603e	gnome2-utils	8c4f10560be6126440766f4a6ed30b72	libtool	5d35e1ee93a7edfd2052fe07b8771b95	multilib	d410501a125f99ffb560b0c523cd3d1e	toolchain-funcs	e0d829078731b201984b8e02bfddd4e8	xdg-utils	91bb690f22373080fa695be019b7ef94
 _md5_=f78dfb61cb4e5e4b948e98ec2fd2103c

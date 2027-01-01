@@ -1,0 +1,8 @@
+libndp_rule:
+  generator: github-1
+  packages:
+    - libndp:
+        github:
+          user: jpirko
+          repo: libndp
+          query: tags

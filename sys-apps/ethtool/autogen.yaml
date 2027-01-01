@@ -1,0 +1,6 @@
+ethtool_rule:
+  generator: gnu-1
+  packages:
+    - ethtool:
+        base_url: https://www.kernel.org/pub/software/network/ethtool/
+        compression: xz

@@ -1,0 +1,15 @@
+BDEPEND=sys-devel/bison sys-devel/flex virtual/pkgconfig >=app-portage/elt-patches-20170815 || ( >=sys-devel/automake-1.17:1.17 ) >=sys-devel/autoconf-2.71 >=sys-devel/libtool-2.4 virtual/pkgconfig
+DEFINED_PHASES=compile configure install postinst prepare setup
+DEPEND=test? ( dev-libs/check ) sys-apps/shadow
+DESCRIPTION=Linux IPv6 Router Advertisement Daemon
+EAPI=8
+HOMEPAGE=https://radvd-project.github.io/
+IUSE=selinux test
+KEYWORDS=*
+LICENSE=BSD
+RDEPEND=dev-libs/libbsd selinux? ( sec-policy/selinux-radvd )
+RESTRICT=!test? ( test )
+SLOT=0
+SRC_URI=https://github.com/radvd-project/radvd/releases/download/v2.21/radvd-2.21.tar.xz -> radvd-2.21.tar.xz
+_eclasses_=autotools	619846d0d85ed5d3334692c0215a603e	libtool	5d35e1ee93a7edfd2052fe07b8771b95	multilib	d410501a125f99ffb560b0c523cd3d1e	readme.gentoo-r1	fc9bc1065abc34718ccb1da590da11bb	systemd	8c3f9423bff4e5cc84dcce3a41b355e8	toolchain-funcs	e0d829078731b201984b8e02bfddd4e8	user	875055ddd565382c728563992ae3abf7
+_md5_=66fc765ca1aa317d2fa84798098fd666

@@ -1,4 +1,4 @@
-# net-kit/curated:net-p2p/gtk-gnutella
+# net-kit/q1_2027:net-p2p/gtk-gnutella
 # Distributed under the terms of the GNU General Public License v2
 
 EAPI=7
@@ -46,10 +46,10 @@ src_configure() {
 	# options so we must construct the configuration by hand.
 
 	local myconf=(
-		$(usev gtk '--gtk2' '--topless')
-		$(usev !dbus '--disable-dbus' '')
-		$(usev !nls '--disable-nls' '')
-		$(usev !ssl '--disable-gnutls' '')
+		$(usex gtk '--gtk2' '--topless')
+		$(usex !dbus '--disable-dbus' '')
+		$(usex !nls '--disable-nls' '')
+		$(usex !ssl '--disable-gnutls' '')
 	)
 
 	./build.sh \

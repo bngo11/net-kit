@@ -1,0 +1,9 @@
+radvd_rule:
+  generator: github-1
+  packages:
+    - radvd:
+        github:
+          user: radvd-project
+          repo: radvd
+          query: releases
+          tarball: radvd-{version}.tar.xz

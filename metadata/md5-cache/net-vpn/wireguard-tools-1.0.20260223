@@ -9,5 +9,5 @@ LICENSE=GPL-2
 RDEPEND=selinux? ( sec-policy/selinux-wireguard )
 SLOT=0
 SRC_URI=https://github.com/WireGuard/wireguard-tools/tarball/49ce333da02056ae7b22ee2aeb6afe8aaed79b19 -> wireguard-tools-1.0.20260223-49ce333.tar.gz
-_eclasses_=bash-completion-r1	69a79f8e32ae338dd3d724beb11cb964	linux-info	c90a203b1c14cfa77bd3e37a0e96c955	multilib	d410501a125f99ffb560b0c523cd3d1e	systemd	71fd8d2065d102753fb9e4d20eaf3e9f	toolchain-funcs	e0d829078731b201984b8e02bfddd4e8
+_eclasses_=bash-completion-r1	69a79f8e32ae338dd3d724beb11cb964	linux-info	c90a203b1c14cfa77bd3e37a0e96c955	multilib	d410501a125f99ffb560b0c523cd3d1e	systemd	8c3f9423bff4e5cc84dcce3a41b355e8	toolchain-funcs	e0d829078731b201984b8e02bfddd4e8
 _md5_=3f180b86b23ff0089da9adf11f591922
