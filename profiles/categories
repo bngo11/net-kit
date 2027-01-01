@@ -1,4 +1,5 @@
 app-admin
+app-benchmarks
 dev-libs
 dev-python
 mail-client
@@ -16,11 +17,15 @@ net-libs
 net-mail
 net-misc
 net-nds
+net-news
+net-nntp
 net-p2p
 net-proxy
+net-voip
 net-vpn
 net-wireless
 sys-apps
+virtual
 www-apps
 www-misc
 www-servers
