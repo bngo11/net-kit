@@ -1,0 +1,15 @@
+BDEPEND=>=dev-lang/go-1.21:= >=dev-lang/go-1.12 app-arch/unzip virtual/pkgconfig
+DEFINED_PHASES=compile configure install postinst prepare setup unpack
+DEPEND=sys-libs/pam filecaps? ( sys-libs/libcap ) sys-apps/shadow
+DESCRIPTION=A painless self-hosted Git service
+EAPI=7
+HOMEPAGE=https://gitea.com https://github.com/go-gitea/gitea
+IUSE=systemd +filecaps
+KEYWORDS=*
+LICENSE=Apache-2.0 BSD BSD-2 CC0-1.0 ISC MIT MPL-2.0
+RDEPEND=sys-libs/pam dev-vcs/git virtual/tmpfiles
+RESTRICT=strip
+SLOT=0
+SRC_URI=https://github.com/go-gitea/gitea/releases/download/v29.0.0/gitea-src-29.0.0.tar.gz -> gitea-src-29.0.0.tar.gz https://direct.funtoo.org/ae/5f/f9/ae5ff9bcdd4bee475c29af24f68ae3f64b98872550c6a1086dbd5ecf9b5833af16c04233041aa884d73138efabd3cfc598cbcea12b28ef5eae99814587591aaf -> gitea-29.0.0-funtoo-go-bundle-40825e78f6667c6d5eed118694135504ac53bbb06a8462a38d7faa8650a1c9bfa41633c9706c0e3e4e53f775b1952679f40ee0fced950af99bdd6c9617f380a4.tar.gz
+_eclasses_=eutils	6e6c2737b59a4b982de6fb3ecefd87f8	fcaps	9445d60c1eb084a91c38ef4c070b2f16	flag-o-matic	d0939f99dd528dd0c5ec25284877bf5c	go-module	0303dfeb858bd100de378d4a6ca775d9	multilib	d410501a125f99ffb560b0c523cd3d1e	systemd	71fd8d2065d102753fb9e4d20eaf3e9f	tmpfiles	6f14f7c8fb6f63585daa89581247c82c	toolchain-funcs	e0d829078731b201984b8e02bfddd4e8	user	875055ddd565382c728563992ae3abf7	xdg-utils	91bb690f22373080fa695be019b7ef94
+_md5_=990404eeaa94b714a8c8d48b11383df1
