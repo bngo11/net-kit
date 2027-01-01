@@ -8,5 +8,5 @@ LICENSE=MIT
 RESTRICT=strip
 SLOT=0
 SRC_URI=https://github.com/amnezia-vpn/amneziawg-go/tarball/1015ffbe5c7c17b1911521bdd9c8f63b8bfc5c11 -> amneziawg-go-3.1.20261221-1015ffb.tar.gz https://direct.funtoo.org/4d/3e/67/4d3e6714690b2fc1e78e56e29e7cd1230adaf94629eb53ef10bc377e99b264b6aa51d6ab5ed06a91fc404907ccfed5f1002f18ef46b16ad859bfa236f5de4316 -> amneziawg-go-3.1.20261221-funtoo-go-bundle-87d2e780d7a1f43637dfd35dafae8c628d374d60575af8e0d2356b8792a94022fac4e2bc41fc143c261b8759e27a386fd559dc00fd1b4d6c25e4d167a3c28ad6.tar.gz
-_eclasses_=go-module	0303dfeb858bd100de378d4a6ca775d9	xdg-utils	91bb690f22373080fa695be019b7ef94
+_eclasses_=go-module	d23e483b85c0d975726610bb00937d7d	xdg-utils	91bb690f22373080fa695be019b7ef94
 _md5_=8e2aeb0bfb6b5daf5c29504aea03a4a5
