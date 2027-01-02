@@ -1,0 +1,6 @@
+type = process
+command = /usr/sbin/NetworkManager -n
+smooth-recovery = true
+before: network.target
+depends-on: dbus
+depends-on: pre-network.target

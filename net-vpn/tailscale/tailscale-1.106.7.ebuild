@@ -2,7 +2,7 @@
 
 EAPI=7
 
-inherit go-module tmpfiles
+inherit dinit go-module tmpfiles
 
 DESCRIPTION="Tailscale VPN client"
 SRC_URI="https://github.com/tailscale/tailscale/archive/v1.106.7.tar.gz -> tailscale-1.106.7.tar.gz"
@@ -28,4 +28,5 @@ src_install() {
 	newtmpfiles "${FILESDIR}/${PN}.tmpfiles" ${PN}.conf
 	newinitd "${FILESDIR}/${PN}d.initd" ${PN}
 	newconfd "${FILESDIR}/${PN}d.confd" ${PN}
+	dinit_newservice "${FILESDIR}/${PN}d.dinit" ${PN}d
 }

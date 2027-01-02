@@ -2,7 +2,7 @@
 
 EAPI=7
 
-inherit edo tmpfiles toolchain-funcs user
+inherit dinit edo tmpfiles toolchain-funcs user
 
 DESCRIPTION="{{ desc }}"
 HOMEPAGE="{{ homepage }}"
@@ -154,6 +154,13 @@ src_install() {
 
 	newinitd "${FILESDIR}"/chronyd.init-r2 chronyd
 	newconfd "${T}"/chronyd.conf chronyd
+
+	local chrony_user_opt=""
+	use caps && chrony_user_opt="-u ntp"
+	sed -e "s/@CHRONY_USER_OPT@/${chrony_user_opt}/g" \
+		"${FILESDIR}"/chronyd.dinit.in > "${T}"/chronyd.dinit || die
+	dinit_newservice "${T}"/chronyd.dinit chronyd
+	dinit_newservice "${FILESDIR}"/chrony.dinit chrony
 
 	insinto /etc/${PN}
 	newins examples/chrony.conf.example1 chrony.conf

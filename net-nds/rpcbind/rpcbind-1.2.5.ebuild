@@ -3,7 +3,7 @@
 
 EAPI=6
 
-inherit systemd
+inherit dinit systemd
 
 if [[ ${PV} == "9999" ]] ; then
 	EGIT_REPO_URI="git://linux-nfs.org/~steved/rpcbind.git"
@@ -53,4 +53,5 @@ src_install() {
 
 	newinitd "${FILESDIR}"/${PN}.initd ${PN}
 	newconfd "${FILESDIR}"/${PN}.confd ${PN}
+	dinit_newservice "${FILESDIR}"/${PN}.dinit ${PN}
 }

@@ -4,7 +4,7 @@ EAPI=7
 VALA_USE_DEPEND="vapigen"
 PYTHON_COMPAT=( python3+ )
 
-inherit linux-info meson python-any-r1 readme.gentoo-r1 toolchain-funcs udev user vala virtualx
+inherit dinit linux-info meson python-any-r1 readme.gentoo-r1 toolchain-funcs udev user vala virtualx
 
 DESCRIPTION="A set of co-operative tools that make networking simple and straightforward"
 HOMEPAGE="https://wiki.gnome.org/Projects/NetworkManager"
@@ -13,7 +13,7 @@ SRC_URI="{{artifacts[0].src_uri}}"
 LICENSE="GPL-2+ LGPL-2.1+"
 SLOT="0"
 
-IUSE="audit bluetooth +concheck connection-sharing debug dhcpcd elogind gnutls +gtk-doc +introspection iptables iwd psl libedit lto +nss nftables +modemmanager ofono ovs policykit ppp resolvconf selinux syslog teamd test +tools +vala +wifi"
+IUSE="audit bluetooth +concheck connection-sharing debug dhcpcd elogind gnutls +gtk-doc +introspection iptables iwd psl libedit lto +nss nftables +modemmanager ofono +openrc ovs policykit ppp resolvconf selinux syslog teamd test +tools +vala +wifi"
 RESTRICT="!test? ( test )"
 
 REQUIRED_USE="
@@ -308,15 +308,18 @@ src_install() {
 
 	newinitd "${FILESDIR}/init.d.NetworkManager-r2" NetworkManager
 	newconfd "${FILESDIR}/conf.d.NetworkManager" NetworkManager
+	dinit_newservice "${FILESDIR}"/networkmanager.dinit networkmanager
 
 	# Need to keep the /etc/NetworkManager/dispatched.d for dispatcher scripts
 	keepdir /etc/NetworkManager/dispatcher.d
 
 	# Provide openrc net dependency only when nm is connected
-	exeinto /etc/NetworkManager/dispatcher.d
-	newexe "${FILESDIR}/10-openrc-status-r4" 10-openrc-status
-	sed -e "s:@EPREFIX@:${EPREFIX}:g" \
-		-i "${ED}/etc/NetworkManager/dispatcher.d/10-openrc-status" || die
+	if use openrc; then
+		exeinto /etc/NetworkManager/dispatcher.d
+		newexe "${FILESDIR}/10-openrc-status-r4" 10-openrc-status
+		sed -e "s:@EPREFIX@:${EPREFIX}:g" \
+			-i "${ED}/etc/NetworkManager/dispatcher.d/10-openrc-status" || die
+	fi
 
 	keepdir /etc/NetworkManager/system-connections
 	chmod 0600 "${ED}"/etc/NetworkManager/system-connections/.keep* # bug #383765, upstream bug #754594
